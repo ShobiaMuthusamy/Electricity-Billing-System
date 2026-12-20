@@ -53,3 +53,9 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Consumer data files
+*.dat
+
+# Dev-C++ temporary files
+*.layout
